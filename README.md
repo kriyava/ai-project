@@ -1,2 +1,8 @@
-# ai-project
-My AI learning and practice projects using Python and Machine Learning.
+# AI Project
+
+This repository contains my experiments with AI and Python.
+
+Topics:
+- Machine Learning
+- NLP
+- AI Tools
